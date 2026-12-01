@@ -38,11 +38,30 @@ Como requisito central da atividade acadêmica, toda a arquitetura das páginas 
 
 ## 📂 Estrutura de Arquivos
 
-```text
-truelove/
-├── assets/             # Imagens da capa, personagens e ícone do GitHub
-├── index.html          # Página inicial (Sinopse e Onde Ler)
-├── personagens.html    # Galeria e fichas dos personagens
-├── style.css           # Estilização global e responsividade
-├── script.js           # Interatividade (menu, filtros e modal)
-└── README.md           # Documentação do projeto
+    truelove/
+    ├── assets/             # Imagens da capa, personagens e ícone do GitHub
+    ├── index.html          # Página inicial (Sinopse e Onde Ler)
+    ├── personagens.html    # Galeria e fichas dos personagens
+    ├── style.css           # Estilização global e responsividade
+    ├── script.js           # Interatividade (menu, filtros e modal)
+    └── README.md           # Documentação do projeto
+
+---
+
+## 🚀 Como Executar Localmente
+
+1. Clone este repositório:
+
+    git clone https://github.com/bialboo/truelove.git
+
+2. Acesse a pasta do projeto:
+
+    cd truelove
+
+3. Abra o arquivo `index.html` diretamente no navegador ou utilize a extensão **Live Server** no VS Code.
+
+---
+
+## 👩‍💻 Autoria
+
+Desenvolvido por **Beatriz Guollo** ([github.com/bialboo](https://github.com/bialboo)) como projeto acadêmico de Interface Web. Todos os direitos sobre a obra e ilustrações originais pertencem aos autores de *Operation: True Love*.
