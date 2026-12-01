@@ -1,106 +1,227 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personagens</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personagens | Operation: True Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <header class="navbar">
+    <section class="container nav-content">
+      <a href="index.html" class="logo">
+        <span class="heart-icon">♥</span> Operation: <span>True Love</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu" id="menuToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Sobre</a>
+        <a href="index.html#onde-ler">Onde Ler</a>
+        <a href="personagens.html" class="active">Personagens</a>
+      </nav>
+    </section>
+  </header>
 
-    <header>
-        <h1>Operation: True Love</h1>
-        <nav>
-            <a href="index.html">Sobre</a>
-            <a href="personagens.html">Personagens</a>
-            <a href="https://github.com/bialboo" target="_blank">Contato</a>
-        </nav>
-    </header>
+  <main class="section page-top">
+    <section class="container">
+      <header class="section-header">
+        <span class="section-tag">Elenco</span>
+        <h1>Personagens</h1>
+        <p class="subtitle">Filtre por papel na história (Main ou Supporting) ou clique em um card para visualizar a ficha.</p>
+      </header>
 
-    <main>
-        <section class="personagens">
-            <article class="personagem">
-                <img src="./assets/sooae.jpg" alt="Personagem 1">
-                <div>
-                    <h3>Su-Ae Shim</h3>
-                    <h4>Main</h4>
-                    <p>Hangul: 심수애, Shim Su-Ae<br>
-                        Data de Nascimento: 8 de janeiro<br>
-                        Idade: 18 anos<br>
-                        Gênero: Feminino<br>
-                        Altura: 160 cm<br>
-                        <br>
-                        Seu lema é "Melhor um diamante com um defeito do que uma pedra sem nenhum."
-                    </p>
-                </div>
-            </article>
+      <!-- FILTROS -->
+      <nav class="filter-bar" aria-label="Filtrar personagens">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="main">Main</button>
+        <button class="filter-btn" data-filter="supporting">Supporting</button>
+      </nav>
 
-            <article class="personagem">
-                <img src="./assets/raim.jpg" alt="Personagem 2">
-                <div>
-                    <h3>Ra-Im Yu</h3>
-                    <h4>Supporting</h4>
-                    <p>Hangul: 유라임, Yu Ra-Im <br>
-                        Data de Nascimento: 7 de novembro<br>
-                        Idade: 18 anos<br>
-                        Gênero: Feminino<br>
-                        Altura: 168 cm
-                    </p>
-                </div>
-            </article>
+      <!-- CARDS -->
+      <section class="characters-grid" id="charactersGrid">
+        <!-- Personagem 1 -->
+        <article class="char-card"
+          data-role="main"
+          data-name="Su-Ae Shim"
+          data-badge="Main"
+          data-hangul="심수애, Shim Su-Ae"
+          data-birth="8 de janeiro"
+          data-age="18 anos"
+          data-gender="Feminino"
+          data-height="160 cm"
+          data-bio="Protagonista gentil, criativa e determinada. Ao descobrir que seu contador de amor é zero no Jellypop, decide virar o jogo usando sua própria inteligência e coragem.">
+          <figure class="char-img-wrap">
+            <img src="assets/sooae.jpg" alt="Su-Ae Shim" />
+            <figcaption class="char-tag">Main</figcaption>
+          </figure>
+          <section class="char-info">
+            <h3>Su-Ae Shim</h3>
+            <ul class="char-specs">
+              <li><strong>Hangul:</strong> 심수애, Shim Su-Ae</li>
+              <li><strong>Data de Nascimento:</strong> 8 de janeiro</li>
+              <li><strong>Idade:</strong> 18 anos</li>
+              <li><strong>Gênero:</strong> Feminino</li>
+              <li><strong>Altura:</strong> 160 cm</li>
+            </ul>
+            <p class="char-bio">
+              Protagonista gentil, criativa e determinada. Ao descobrir que seu contador de amor é zero no Jellypop, decide virar o jogo usando sua própria inteligência e coragem.
+            </p>
+          </section>
+        </article>
 
-            <article class="personagem">
-                <img src="./assets/eunhyeok.jpg" alt="Personagem 3">
-                <div>
-                    <h3>Eun-Hyeok Go</h3>
-                    <h4>Main</h4>
-                    <p>Hangul: 고은혁, Go Eun-Hyuk<br>
-                    Data de Nascimento: 27 de abril<br>
-                    Idade: 18 anos<br>
-                    Gênero: Masculino<br>
-                    Altura: 185 cm<br>
-                    <br>
-                    Seu lema é "Vamos nos concentrar no presente."
-                    </p>
-                </div>
-            </article>
+        <!-- Personagem 2 -->
+        <article class="char-card"
+          data-role="supporting"
+          data-name="Ra-Im Yu"
+          data-badge="Supporting"
+          data-hangul="유라임, Yu Ra-Im"
+          data-birth="7 de novembro"
+          data-age="18 anos"
+          data-gender="Feminino"
+          data-height="168 cm"
+          data-bio="Meia-irmã carismática de Su-ae que parece ter tudo. Por trás da aparência doce e frágil, esconde inseguranças profundas e inveja da vida de Su-ae.">
+          <figure class="char-img-wrap">
+            <img src="assets/raim.jpg" alt="Ra-Im Yu" />
+            <figcaption class="char-tag tag-alt">Supporting</figcaption>
+          </figure>
+          <section class="char-info">
+            <h3>Ra-Im Yu</h3>
+            <ul class="char-specs">
+              <li><strong>Hangul:</strong> 유라임, Yu Ra-Im</li>
+              <li><strong>Data de Nascimento:</strong> 7 de novembro</li>
+              <li><strong>Idade:</strong> 18 anos</li>
+              <li><strong>Gênero:</strong> Feminino</li>
+              <li><strong>Altura:</strong> 168 cm</li>
+            </ul>
+            <p class="char-bio">
+              Meia-irmã carismática de Su-ae que parece ter tudo. Por trás da aparência doce e frágil, esconde inseguranças profundas e inveja da vida de Su-ae.
+            </p>
+          </section>
+        </article>
 
-            <article class="personagem">
-                <img src="./assets/dohwa.jpeg" alt="Personagem 4">
-                <div>
-                    <h3>Do-Hwa Baek</h3>
-                    <h4>Supporting</h4>
-                    <p>Hangul: 백도화, Baek Do-Hwa<br>
-                        Data de Nascimento: 24 de outubro<br>
-                        Idade: 18 anos<br>
-                        Gênero: Masculino<br>
-                        Altura: 184 cm<br>
-                        <br>
-                        Seu lema é "Não cochile, durma."
-                    </p>
-                </div>
-            </article>
+        <!-- Personagem 3 -->
+        <article class="char-card"
+          data-role="main"
+          data-name="Eun-Hyeok Go"
+          data-badge="Main"
+          data-hangul="고은혁, Go Eun-Hyuk"
+          data-birth="27 de abril"
+          data-age="18 anos"
+          data-gender="Masculino"
+          data-height="185 cm"
+          data-bio="Amigo de Minu, observador, leal e misterioso. Embora pareça frio à primeira vista, protege Su-ae silenciosamente e guarda segredos familiares difíceis.">
+          <figure class="char-img-wrap">
+            <img src="assets/eunhyeok.jpg" alt="Eun-Hyeok Go" />
+            <figcaption class="char-tag">Main</figcaption>
+          </figure>
+          <section class="char-info">
+            <h3>Eun-Hyeok Go</h3>
+            <ul class="char-specs">
+              <li><strong>Hangul:</strong> 고은혁, Go Eun-Hyuk</li>
+              <li><strong>Data de Nascimento:</strong> 27 de abril</li>
+              <li><strong>Idade:</strong> 18 anos</li>
+              <li><strong>Gênero:</strong> Masculino</li>
+              <li><strong>Altura:</strong> 185 cm</li>
+            </ul>
+            <p class="char-bio">
+              Amigo de Minu, observador, leal e misterioso. Embora pareça frio à primeira vista, protege Su-ae silenciosamente e guarda segredos familiares difíceis.
+            </p>
+          </section>
+        </article>
 
-            <article class="personagem">
-                <img src="./assets/minu.jpg" alt="Personagem 5">
-                <div>
-                    <h3>Min-U Kang</h3>
-                    <h4>Supporting</h4>
-                    <p>Hangul: 강민우, Kang Min-U<br>
-                        Data de Nascimento: 3 de setembro<br>
-                        Idade: 18 anos<br>
-                        Gênero: Masculino<br>
-                        Altura: 181 cm
-                    </p>
-                </div>
-            </article>
+        <!-- Personagem 4 -->
+        <article class="char-card"
+          data-role="supporting"
+          data-name="Do-Hwa Baek"
+          data-badge="Supporting"
+          data-hangul="백도화, Baek Do-Hwa"
+          data-birth="24 de outubro"
+          data-age="18 anos"
+          data-gender="Masculino"
+          data-height="184 cm"
+          data-bio="Popular na escola e trainee de idol, esconde uma rotina solitária por trás do sorriso. Encontra em Su-ae uma amizade verdadeira e leve.">
+          <figure class="char-img-wrap">
+            <img src="assets/dohwa.jpeg" alt="Do-Hwa Baek" />
+            <figcaption class="char-tag tag-alt">Supporting</figcaption>
+          </figure>
+          <section class="char-info">
+            <h3>Do-Hwa Baek</h3>
+            <ul class="char-specs">
+              <li><strong>Hangul:</strong> 백도화, Baek Do-Hwa</li>
+              <li><strong>Data de Nascimento:</strong> 24 de outubro</li>
+              <li><strong>Idade:</strong> 18 anos</li>
+              <li><strong>Gênero:</strong> Masculino</li>
+              <li><strong>Altura:</strong> 184 cm</li>
+            </ul>
+            <p class="char-bio">
+              Popular na escola e trainee de idol, esconde uma rotina solitária por trás do sorriso. Encontra em Su-ae uma amizade verdadeira e leve.
+            </p>
+          </section>
+        </article>
+
+        <!-- Personagem 5 -->
+        <article class="char-card"
+          data-role="supporting"
+          data-name="Min-U Kang"
+          data-badge="Supporting"
+          data-hangul="강민우, Kang Min-U"
+          data-birth="3 de setembro"
+          data-age="18 anos"
+          data-gender="Masculino"
+          data-height="181 cm"
+          data-bio="Namorado indiferente de Su-ae que inicia toda a reviravolta da história ao demonstrar negligência e proximidade suspeita com Ra-im.">
+          <figure class="char-img-wrap">
+            <img src="assets/minu.jpg" alt="Min-U Kang" />
+            <figcaption class="char-tag tag-alt">Supporting</figcaption>
+          </figure>
+          <section class="char-info">
+            <h3>Min-U Kang</h3>
+            <ul class="char-specs">
+              <li><strong>Hangul:</strong> 강민우, Kang Min-U</li>
+              <li><strong>Data de Nascimento:</strong> 3 de setembro</li>
+              <li><strong>Idade:</strong> 18 anos</li>
+              <li><strong>Gênero:</strong> Masculino</li>
+              <li><strong>Altura:</strong> 181 cm</li>
+            </ul>
+            <p class="char-bio">
+              Namorado indiferente de Su-ae que inicia toda a reviravolta da história ao demonstrar negligência e proximidade suspeita com Ra-im.
+            </p>
+          </section>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <dialog class="modal-dialog" id="charModal">
+    <article class="modal-box">
+      <button class="modal-close" id="closeModal" aria-label="Fechar">✕</button>
+      <section class="modal-body">
+        <img id="modalImg" src="" alt="" />
+        <section class="modal-text">
+          <span class="badge" id="modalBadge">Main</span>
+          <h2 id="modalName">Nome</h2>
+          <ul class="char-specs" id="modalSpecs"></ul>
+          <p class="char-bio" id="modalBio"></p>
         </section>
-    </main>
+      </section>
+    </article>
+  </dialog>
 
-    <footer>
-        <p>&copy; 2024 Operation True Love. Todos os direitos reservados.</p>
-        <p><a href="https://github.com/bialboo" target="_blank">Contato</a></p>
+    <footer class="footer">
+        <section class="container footer-content">
+            <p class="footer-author">
+            © 2024 Operation True Love • Desenvolvido por
+            <a href="https://github.com/bialboo" target="_blank" rel="noopener noreferrer" class="github-link">
+                <strong>Beatriz Guollo</strong>
+                <img src="assets/github.png" alt="GitHub" />
+            </a>
+            </p>
+            <a href="index.html">← Voltar para o início</a>
+        </section>
     </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
